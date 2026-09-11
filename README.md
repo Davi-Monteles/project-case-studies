@@ -8,7 +8,8 @@ Este repositório apresenta problema, arquitetura, decisões técnicas e status 
 
 | Projeto | Tipo | Status | Código |
 |---|---|---|---|
-| [Lead Intelligence OS](./lead-intelligence-os.md) | IA aplicada e automação B2B | Componentes funcionais; validação atual incompleta | Privado |
+| [Lead Intelligence OS](./lead-intelligence-os.md) | IA aplicada e automação B2B | Projeto privado em desenvolvimento; validação atual incompleta | Privado |
+| [Adaptadores de Provedores de IA](./ai-provider-adapters.md) | Integrações em formato OpenAI | Experimental, código privado | Privado |
 | [Opportunity OS](./opportunity-os.md) | Sistema de agentes e revisão | Em desenvolvimento, modo SHADOW | Privado |
 | [BetsCount](./betscount.md) | IA e mensageria multiusuário | Implementação local; hospedagem Northflank histórica | Privado |
 | [Discord + bot](./discord-automation.md) | Automação de comunidade | Entregue para cliente real | Privado |
