@@ -2,7 +2,7 @@
 
 ## Status
 
-Ferramenta privada funcional, hospedada na Northflank, com usuários reais. O código-fonte permanece privado.
+Ferramenta privada de IA e mensageria. A implementação local disponível usa Node.js/Express e Supabase/PostgreSQL. Há evidência histórica de hospedagem na Northflank; disponibilidade atual não foi confirmada. O código-fonte permanece privado.
 
 ## Problema abordado
 
@@ -10,7 +10,7 @@ Um agente multiusuário precisa atender solicitações em tempo real sem mistura
 
 ## Solução
 
-O BetsCount foi estruturado com isolamento de contexto por usuário e persistência. O sistema foi testado com cinco operadores simultâneos e possui usuários reais.
+O BetsCount foi estruturado com isolamento de contexto por usuário e persistência. Há registro histórico de teste com cinco operadores simultâneos. Esse teste valida o fluxo relatado, não escala ou disponibilidade atual.
 
 ## Arquitetura simplificada
 
@@ -27,21 +27,23 @@ flowchart LR
 ## Decisões técnicas
 
 - Identificação e separação de contexto por usuário.
-- Persistência para continuidade das interações.
-- Hospedagem na Northflank.
-- Fluxo multiusuário validado com cinco operadores simultâneos.
+- Persistência no Supabase/PostgreSQL para continuidade das interações.
+- API de IA integrada ao fluxo conversacional.
+- Hospedagem histórica na Northflank.
+- Teste histórico com cinco operadores simultâneos.
 
 ## Tecnologias
 
-- Python.
+- Node.js e Express na implementação local disponível.
 - PostgreSQL e Supabase.
-- APIs e mensageria.
-- Northflank.
+- API de IA e mensageria.
+- Northflank somente como infraestrutura histórica relatada.
 
 ## Limitações
 
 - Este documento não apresenta dados de desempenho além do teste informado.
 - Não são publicados números de usuários, mensagens ou detalhes operacionais.
+- Disponibilidade atual e escala operacional não foram verificadas nesta revisão.
 - O código e as integrações permanecem privados.
 
 ## Privacidade

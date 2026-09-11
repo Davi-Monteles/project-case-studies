@@ -8,8 +8,9 @@ Este repositório apresenta problema, arquitetura, decisões técnicas e status 
 
 | Projeto | Tipo | Status | Código |
 |---|---|---|---|
-| [Lead Intelligence OS](./lead-intelligence-os.md) | Ferramenta interna B2B | Funcional, execução local | Privado |
-| [BetsCount](./betscount.md) | Agente multiusuário | Funcional, hospedado na Northflank | Privado |
+| [Lead Intelligence OS](./lead-intelligence-os.md) | IA aplicada e automação B2B | Componentes funcionais; validação atual incompleta | Privado |
+| [Opportunity OS](./opportunity-os.md) | Sistema de agentes e revisão | Em desenvolvimento, modo SHADOW | Privado |
+| [BetsCount](./betscount.md) | IA e mensageria multiusuário | Implementação local; hospedagem Northflank histórica | Privado |
 | [Discord + bot](./discord-automation.md) | Automação de comunidade | Entregue para cliente real | Privado |
 
 ## Política de privacidade
@@ -25,8 +26,8 @@ Os documentos não incluem:
 
 ## Autor
 
-Davi Monteles — Desenvolvedor Full-Stack Júnior
+Davi Monteles — Desenvolvedor Júnior | IA Aplicada, Automação e Integrações
 
-- Portfólio: https://davimonteles.vercel.app
+- Portfólio: https://davimonteles.vercel.app/pt
 - GitHub: https://github.com/Davi-Monteles
 - LinkedIn: https://www.linkedin.com/in/davi-monteles-9888333a8/
